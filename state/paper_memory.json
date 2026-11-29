@@ -202,8 +202,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 63.0,
       "summary": "As Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** Recent integration of Vision-Language Models (VLMs) into point-correspondenc"
+    },
+    {
+      "timestamp_utc": "2026-11-29T10:52:57.421545+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 63.0,
+      "summary": "**Research Opportunity: Embodied Agentic Tool Use**\n\n*   **Breakthrough Signal:** Recent advancements in *Tracking Any Point with Agentic Visual Reasoning* (2611.34943v1) and *DexLink* (2611.34936v1) "
     }
   ],
-  "total_harvests": 17,
-  "last_harvest_utc": "2026-11-28T10:46:29.571473+00:00"
+  "total_harvests": 18,
+  "last_harvest_utc": "2026-11-29T10:52:57.421545+00:00"
 }
