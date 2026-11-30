@@ -64,7 +64,14 @@
     "2611.34942v1",
     "2611.34941v1",
     "2611.34935v1",
-    "2611.34934v1"
+    "2611.34934v1",
+    "2611.37957v1",
+    "2611.37955v1",
+    "2611.37953v1",
+    "2611.37958v1",
+    "2611.37959v1",
+    "2611.37952v1",
+    "2611.37951v1"
   ],
   "harvest_history": [
     {
@@ -210,8 +217,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 63.0,
       "summary": "**Research Opportunity: Embodied Agentic Tool Use**\n\n*   **Breakthrough Signal:** Recent advancements in *Tracking Any Point with Agentic Visual Reasoning* (2611.34943v1) and *DexLink* (2611.34936v1) "
+    },
+    {
+      "timestamp_utc": "2026-11-30T12:08:43.764106+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *MultiVerse* (2611.37957v1) reveals that delegation success hin"
     }
   ],
-  "total_harvests": 18,
-  "last_harvest_utc": "2026-11-29T10:52:57.421545+00:00"
+  "total_harvests": 19,
+  "last_harvest_utc": "2026-11-30T12:08:43.764106+00:00"
 }
