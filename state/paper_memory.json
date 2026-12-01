@@ -71,7 +71,14 @@
     "2611.37958v1",
     "2611.37959v1",
     "2611.37952v1",
-    "2611.37951v1"
+    "2611.37951v1",
+    "2611.41901v1",
+    "2611.41907v1",
+    "2611.41908v1",
+    "2611.41905v1",
+    "2611.41904v1",
+    "2611.41903v1",
+    "2611.41898v1"
   ],
   "harvest_history": [
     {
@@ -225,8 +232,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *MultiVerse* (2611.37957v1) reveals that delegation success hin"
+    },
+    {
+      "timestamp_utc": "2026-12-01T19:49:11.013600+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As SynthScholar PI, I present the following research directive on agentic tool use:\n\n*   **Breakthrough Signal:** *EnvOpt* (2611.41901v1) demonstrates that recursive self-improvement (RSI) for tool-us"
     }
   ],
-  "total_harvests": 19,
-  "last_harvest_utc": "2026-11-30T12:08:43.764106+00:00"
+  "total_harvests": 20,
+  "last_harvest_utc": "2026-12-01T19:49:11.013600+00:00"
 }
