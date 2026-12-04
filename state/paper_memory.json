@@ -85,7 +85,14 @@
     "2612.02449v1",
     "2612.02446v1",
     "2612.02445v1",
-    "2612.02443v1"
+    "2612.02443v1",
+    "2612.05548v1",
+    "2612.05547v1",
+    "2612.05544v1",
+    "2612.05543v1",
+    "2612.05542v1",
+    "2612.05541v1",
+    "2612.05540v1"
   ],
   "harvest_history": [
     {
@@ -255,8 +262,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *SpatialPaw* (2612.02447v1) demonstrates that delegating comple"
+    },
+    {
+      "timestamp_utc": "2026-12-04T03:30:35.901478+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As Principal Investigator, I identify the following research brief for agentic tool use:\n\n*   **Breakthrough Signal:** Integration of multi-step reasoning with domain-specific rubrics, as evidenced in"
     }
   ],
-  "total_harvests": 21,
-  "last_harvest_utc": "2026-12-03T00:57:51.564094+00:00"
+  "total_harvests": 22,
+  "last_harvest_utc": "2026-12-04T03:30:35.901478+00:00"
 }
