@@ -92,7 +92,14 @@
     "2612.05543v1",
     "2612.05542v1",
     "2612.05541v1",
-    "2612.05540v1"
+    "2612.05540v1",
+    "2612.06322v1",
+    "2612.06321v1",
+    "2612.06315v1",
+    "2612.06320v1",
+    "2612.06319v1",
+    "2612.06314v1",
+    "2612.06312v1"
   ],
   "harvest_history": [
     {
@@ -270,8 +277,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As Principal Investigator, I identify the following research brief for agentic tool use:\n\n*   **Breakthrough Signal:** Integration of multi-step reasoning with domain-specific rubrics, as evidenced in"
+    },
+    {
+      "timestamp_utc": "2026-12-05T11:04:31.122952+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As Principal Investigator, I identify the following opportunity in agentic tool use:\n\n*   **Breakthrough Signal:** *Agentic Geometric Perception* (2612.06322v1) demonstrates that agents can surpass fi"
     }
   ],
-  "total_harvests": 22,
-  "last_harvest_utc": "2026-12-04T03:30:35.901478+00:00"
+  "total_harvests": 23,
+  "last_harvest_utc": "2026-12-05T11:04:31.122952+00:00"
 }
