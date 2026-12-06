@@ -285,8 +285,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "As Principal Investigator, I identify the following opportunity in agentic tool use:\n\n*   **Breakthrough Signal:** *Agentic Geometric Perception* (2612.06322v1) demonstrates that agents can surpass fi"
+    },
+    {
+      "timestamp_utc": "2026-12-06T10:45:52.837145+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 75.0,
+      "summary": "As Principal Investigator, I present the following research directive on agentic tool use:\n\n*   **Breakthrough Signal:** *Agentic Geometric Perception* (2612.06322v1) introduces a paradigm shift where"
     }
   ],
-  "total_harvests": 23,
-  "last_harvest_utc": "2026-12-05T11:04:31.122952+00:00"
+  "total_harvests": 24,
+  "last_harvest_utc": "2026-12-06T10:45:52.837145+00:00"
 }
