@@ -99,7 +99,14 @@
     "2612.06320v1",
     "2612.06319v1",
     "2612.06314v1",
-    "2612.06312v1"
+    "2612.06312v1",
+    "2612.07981v1",
+    "2612.07985v1",
+    "2612.07984v1",
+    "2612.07983v1",
+    "2612.07982v1",
+    "2612.07980v1",
+    "2612.07979v1"
   ],
   "harvest_history": [
     {
@@ -293,8 +300,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 75.0,
       "summary": "As Principal Investigator, I present the following research directive on agentic tool use:\n\n*   **Breakthrough Signal:** *Agentic Geometric Perception* (2612.06322v1) introduces a paradigm shift where"
+    },
+    {
+      "timestamp_utc": "2026-12-07T11:58:54.954397+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "**Research Opportunity: Agentic Tool Integration via Temporal Reasoning**\n\n*   **Breakthrough Signal:** *PIVOT* (2612.07981v1) demonstrates that unified temporal frameworks significantly enhance agent"
     }
   ],
-  "total_harvests": 24,
-  "last_harvest_utc": "2026-12-06T10:45:52.837145+00:00"
+  "total_harvests": 25,
+  "last_harvest_utc": "2026-12-07T11:58:54.954397+00:00"
 }
