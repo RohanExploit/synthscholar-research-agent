@@ -106,7 +106,14 @@
     "2612.07983v1",
     "2612.07982v1",
     "2612.07980v1",
-    "2612.07979v1"
+    "2612.07979v1",
+    "2612.11713v1",
+    "2612.11711v1",
+    "2612.11710v1",
+    "2612.11708v1",
+    "2612.11717v1",
+    "2612.11714v1",
+    "2612.11712v1"
   ],
   "harvest_history": [
     {
@@ -308,8 +315,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "**Research Opportunity: Agentic Tool Integration via Temporal Reasoning**\n\n*   **Breakthrough Signal:** *PIVOT* (2612.07981v1) demonstrates that unified temporal frameworks significantly enhance agent"
+    },
+    {
+      "timestamp_utc": "2026-12-08T13:55:29.421166+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following opportunity in agentic tool use:\n\n*   **Breakthrough Signal:** *Action Decision Models for Computer Use* (2612.11711v1) demonstrates th"
     }
   ],
-  "total_harvests": 25,
-  "last_harvest_utc": "2026-12-07T11:58:54.954397+00:00"
+  "total_harvests": 26,
+  "last_harvest_utc": "2026-12-08T13:55:29.421166+00:00"
 }
