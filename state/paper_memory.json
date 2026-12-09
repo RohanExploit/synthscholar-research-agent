@@ -113,7 +113,14 @@
     "2612.11708v1",
     "2612.11717v1",
     "2612.11714v1",
-    "2612.11712v1"
+    "2612.11712v1",
+    "2612.13699v1",
+    "2612.13693v1",
+    "2612.13701v1",
+    "2612.13698v1",
+    "2612.13694v1",
+    "2612.13692v1",
+    "2612.13691v1"
   ],
   "harvest_history": [
     {
@@ -323,8 +330,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following opportunity in agentic tool use:\n\n*   **Breakthrough Signal:** *Action Decision Models for Computer Use* (2612.11711v1) demonstrates th"
+    },
+    {
+      "timestamp_utc": "2026-12-09T15:21:39.165860+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar PI, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *TWMI-Bench (2612.13699v1)* demonstrates that active visual agents must shift from "
     }
   ],
-  "total_harvests": 26,
-  "last_harvest_utc": "2026-12-08T13:55:29.421166+00:00"
+  "total_harvests": 27,
+  "last_harvest_utc": "2026-12-09T15:21:39.165860+00:00"
 }
