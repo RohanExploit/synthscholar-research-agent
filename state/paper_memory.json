@@ -120,7 +120,14 @@
     "2612.13698v1",
     "2612.13694v1",
     "2612.13692v1",
-    "2612.13691v1"
+    "2612.13691v1",
+    "2612.15487v1",
+    "2612.15492v1",
+    "2612.15491v1",
+    "2612.15489v1",
+    "2612.15488v1",
+    "2612.15484v1",
+    "2612.15483v1"
   ],
   "harvest_history": [
     {
@@ -338,8 +345,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar PI, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *TWMI-Bench (2612.13699v1)* demonstrates that active visual agents must shift from "
+    },
+    {
+      "timestamp_utc": "2026-12-10T17:13:34.373946+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "* **Breakthrough Signal:** Frontier coding agents utilize iterative render-and-refine loops (e.g., executing Blender programs) to bridge photo-based data with simulation environments, establishing a r"
     }
   ],
-  "total_harvests": 27,
-  "last_harvest_utc": "2026-12-09T15:21:39.165860+00:00"
+  "total_harvests": 28,
+  "last_harvest_utc": "2026-12-10T17:13:34.373946+00:00"
 }
