@@ -127,7 +127,14 @@
     "2612.15489v1",
     "2612.15488v1",
     "2612.15484v1",
-    "2612.15483v1"
+    "2612.15483v1",
+    "2612.17347v1",
+    "2612.17336v1",
+    "2612.17345v1",
+    "2612.17342v1",
+    "2612.17346v1",
+    "2612.17344v1",
+    "2612.17334v1"
   ],
   "harvest_history": [
     {
@@ -353,8 +360,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "* **Breakthrough Signal:** Frontier coding agents utilize iterative render-and-refine loops (e.g., executing Blender programs) to bridge photo-based data with simulation environments, establishing a r"
+    },
+    {
+      "timestamp_utc": "2026-12-11T18:35:19.157485+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n* **Breakthrough Signal**: *MI-MMSearch (2612.17347v1)* demonstrates that multimodal models now extend ag"
     }
   ],
-  "total_harvests": 28,
-  "last_harvest_utc": "2026-12-10T17:13:34.373946+00:00"
+  "total_harvests": 29,
+  "last_harvest_utc": "2026-12-11T18:35:19.157485+00:00"
 }
