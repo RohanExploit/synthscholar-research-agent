@@ -368,8 +368,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "As Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n* **Breakthrough Signal**: *MI-MMSearch (2612.17347v1)* demonstrates that multimodal models now extend ag"
+    },
+    {
+      "timestamp_utc": "2026-12-12T17:14:17.353342+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 75.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *MI-MMSearch* (2612.17347v1) reveals that MLLMs fail at deep mu"
     }
   ],
-  "total_harvests": 29,
-  "last_harvest_utc": "2026-12-11T18:35:19.157485+00:00"
+  "total_harvests": 30,
+  "last_harvest_utc": "2026-12-12T17:14:17.353342+00:00"
 }
