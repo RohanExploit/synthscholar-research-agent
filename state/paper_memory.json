@@ -141,17 +141,16 @@
     "2612.19032v1",
     "2612.19031v1",
     "2612.19029v1",
-    "2612.19027v1"
+    "2612.19027v1",
+    "2612.22959v1",
+    "2612.22951v1",
+    "2612.22963v1",
+    "2612.22955v1",
+    "2612.22954v1",
+    "2612.22953v1",
+    "2612.22948v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-15T16:53:21.105802+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "* **Breakthrough Signal:** Open-source infrastructure for agentic tool use shows strong momentum via `langgenius/dify`, `langflow-ai/langflow`, and `anthropics/claude-code`, while relevant preprint ac"
-    },
     {
       "timestamp_utc": "2026-11-15T17:16:18.165435+00:00",
       "topic": "agentic ai tool use",
@@ -383,8 +382,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 65.0,
       "summary": "As SynthScholar PI, I identify the following research trajectory for agentic tool use:\n\n* **Breakthrough Signal:** Integration of spatial 3D grounding (*ArcheOne-3D*) with long-horizon VLA control (*P"
+    },
+    {
+      "timestamp_utc": "2026-12-15T22:00:39.030090+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As Principal Investigator, I present the following research brief on Agentic Tool Use:\n\n*   **Breakthrough Signal:** *AtomHarness* (2612.22959v1) introduces atomic-level primitives for LLM-driven robo"
     }
   ],
-  "total_harvests": 32,
-  "last_harvest_utc": "2026-12-14T17:55:11.501002+00:00"
+  "total_harvests": 33,
+  "last_harvest_utc": "2026-12-15T22:00:39.030090+00:00"
 }
