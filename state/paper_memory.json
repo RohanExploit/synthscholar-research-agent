@@ -148,17 +148,16 @@
     "2612.22955v1",
     "2612.22954v1",
     "2612.22953v1",
-    "2612.22948v1"
+    "2612.22948v1",
+    "2612.25148v1",
+    "2612.25144v1",
+    "2612.25149v1",
+    "2612.25146v1",
+    "2612.25141v1",
+    "2612.25140v1",
+    "2612.25138v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-15T17:16:18.165435+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "As SynthScholar Principal Investigator, I present the following research opportunity in agentic tool use:\n\n*   **Breakthrough Signal:** Integrating multimodal vision encoding strategies (Brown et al.,"
-    },
     {
       "timestamp_utc": "2026-11-16T10:05:24.723639+00:00",
       "topic": "agentic ai tool use",
@@ -390,8 +389,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "As Principal Investigator, I present the following research brief on Agentic Tool Use:\n\n*   **Breakthrough Signal:** *AtomHarness* (2612.22959v1) introduces atomic-level primitives for LLM-driven robo"
+    },
+    {
+      "timestamp_utc": "2026-12-16T13:41:59.582229+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following frontier for agentic tool use:\n\n*   **Breakthrough Signal:** *ReSight* (2612.25148v1) and *PokeBot* (2612.25144v1) demonstrate that age"
     }
   ],
-  "total_harvests": 33,
-  "last_harvest_utc": "2026-12-15T22:00:39.030090+00:00"
+  "total_harvests": 34,
+  "last_harvest_utc": "2026-12-16T13:41:59.582229+00:00"
 }
