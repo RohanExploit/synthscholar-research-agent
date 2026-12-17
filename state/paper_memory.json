@@ -155,17 +155,16 @@
     "2612.25146v1",
     "2612.25141v1",
     "2612.25140v1",
-    "2612.25138v1"
+    "2612.25138v1",
+    "2612.27216v1",
+    "2612.27231v1",
+    "2612.27228v1",
+    "2612.27227v1",
+    "2612.27226v1",
+    "2612.27222v1",
+    "2612.27218v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-16T10:05:24.723639+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 77.0,
-      "summary": "**Research Opportunity: Agentic Tool Integration**\n\n*   **Breakthrough Signal:** Recent advancements indicate that specialized reasoning models can achieve native, high-fidelity robot control, shiftin"
-    },
     {
       "timestamp_utc": "2026-11-17T11:00:56.849213+00:00",
       "topic": "agentic ai tool use",
@@ -397,8 +396,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following frontier for agentic tool use:\n\n*   **Breakthrough Signal:** *ReSight* (2612.25148v1) and *PokeBot* (2612.25144v1) demonstrate that age"
+    },
+    {
+      "timestamp_utc": "2026-12-17T08:46:32.734654+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "**Research Brief: Agentic AI Tool Orchestration**\n\n*   **Breakthrough Signal:** Integration of multi-view visual geometry learning (2612.27228v1) into agentic frameworks like *dify* offers a path to g"
     }
   ],
-  "total_harvests": 34,
-  "last_harvest_utc": "2026-12-16T13:41:59.582229+00:00"
+  "total_harvests": 35,
+  "last_harvest_utc": "2026-12-17T08:46:32.734654+00:00"
 }
