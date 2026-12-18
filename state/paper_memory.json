@@ -162,17 +162,16 @@
     "2612.27227v1",
     "2612.27226v1",
     "2612.27222v1",
-    "2612.27218v1"
+    "2612.27218v1",
+    "2612.29449v1",
+    "2612.29447v1",
+    "2612.29444v1",
+    "2612.29446v1",
+    "2612.29443v1",
+    "2612.29442v1",
+    "2612.29441v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-17T11:00:56.849213+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 1,
-      "new_papers": 1,
-      "top_arbitrage_score": 99.0,
-      "summary": "As Principal Investigator, I present the following research synthesis regarding Agentic AI Tool Use:\n\n*   **Breakthrough Signal:** *Autonomous Multi-Agent Coordination in Agentic Ai Tool Use* (2501.00"
-    },
     {
       "timestamp_utc": "2026-11-18T10:35:17.128990+00:00",
       "topic": "agentic ai tool use",
@@ -404,8 +403,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "**Research Brief: Agentic AI Tool Orchestration**\n\n*   **Breakthrough Signal:** Integration of multi-view visual geometry learning (2612.27228v1) into agentic frameworks like *dify* offers a path to g"
+    },
+    {
+      "timestamp_utc": "2026-12-18T08:40:56.493102+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following priority research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *AMoMo* (2612.29449v1) establishes a paradigm for grou"
     }
   ],
-  "total_harvests": 35,
-  "last_harvest_utc": "2026-12-17T08:46:32.734654+00:00"
+  "total_harvests": 36,
+  "last_harvest_utc": "2026-12-18T08:40:56.493102+00:00"
 }
