@@ -173,14 +173,6 @@
   ],
   "harvest_history": [
     {
-      "timestamp_utc": "2026-11-18T10:35:17.128990+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 77.0,
-      "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic AI tool use:\n\n*   **Breakthrough Signal**: Leveraging *StringQFT* (2611.23225v1) as a structured knowle"
-    },
-    {
       "timestamp_utc": "2026-11-19T10:41:08.843738+00:00",
       "topic": "agentic ai tool use",
       "papers_processed": 7,
@@ -411,8 +403,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following priority research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *AMoMo* (2612.29449v1) establishes a paradigm for grou"
+    },
+    {
+      "timestamp_utc": "2026-12-19T08:25:49.613706+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 63.0,
+      "summary": "As SynthScholar PI, I present the following research brief on agentic tool use:\n\n*   **Breakthrough Signal:** *AMoMo* (2612.29449v1) establishes a paradigm for agentic interaction by utilizing \"the fu"
     }
   ],
-  "total_harvests": 36,
-  "last_harvest_utc": "2026-12-18T08:40:56.493102+00:00"
+  "total_harvests": 37,
+  "last_harvest_utc": "2026-12-19T08:25:49.613706+00:00"
 }
