@@ -173,14 +173,6 @@
   ],
   "harvest_history": [
     {
-      "timestamp_utc": "2026-11-19T10:41:08.843738+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 65.0,
-      "summary": "As SynthScholar Principal Investigator, I identify the following opportunity in agentic AI tool use:\n\n*   **Breakthrough Signal:** Integrating world-action models like *Phoenix* (2611.24938v1) into or"
-    },
-    {
       "timestamp_utc": "2026-11-20T10:22:14.502761+00:00",
       "topic": "agentic ai tool use",
       "papers_processed": 7,
@@ -411,8 +403,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 63.0,
       "summary": "As SynthScholar PI, I present the following research brief on agentic tool use:\n\n*   **Breakthrough Signal:** *AMoMo* (2612.29449v1) establishes a paradigm for agentic interaction by utilizing \"the fu"
+    },
+    {
+      "timestamp_utc": "2026-12-20T08:40:02.659123+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 63.0,
+      "summary": "As SynthScholar PI, I present the following research directive on agentic tool use:\n\n*   **Breakthrough Signal:** *AMoMo* (2612.29449v1) demonstrates that world motion models can leverage future-state"
     }
   ],
-  "total_harvests": 37,
-  "last_harvest_utc": "2026-12-19T08:25:49.613706+00:00"
+  "total_harvests": 38,
+  "last_harvest_utc": "2026-12-20T08:40:02.659123+00:00"
 }
