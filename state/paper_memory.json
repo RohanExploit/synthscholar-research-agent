@@ -183,17 +183,16 @@
     "2612.35524v1",
     "2612.35517v1",
     "2612.35518v1",
-    "2612.35515v1"
+    "2612.35515v1",
+    "2612.37743v1",
+    "2612.37753v1",
+    "2612.37752v1",
+    "2612.37750v1",
+    "2612.37744v1",
+    "2612.37742v1",
+    "2612.37741v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-22T10:09:48.237736+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "As SynthScholar PI, I identify the following research trajectory for agentic tool use:\n\n* **Breakthrough Signal:** *PlayCraft* (2611.26624v1) demonstrates that agentic feedback loops can automate the "
-    },
     {
       "timestamp_utc": "2026-11-23T11:07:03.744332+00:00",
       "topic": "agentic ai tool use",
@@ -425,8 +424,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar PI, I present the following research opportunity regarding agentic tool utilization:\n\n*   **Breakthrough Signal:** *Agentic Nanoindentation* (2612.35516v1) demonstrates that LLM-driven"
+    },
+    {
+      "timestamp_utc": "2026-12-23T09:00:30.460194+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar PI, I present the following research directive on agentic AI tool use:\n\n*   **Breakthrough Signal:** *UniVA-Skill* (2612.37753v1) demonstrates that current video models fail to maintai"
     }
   ],
-  "total_harvests": 40,
-  "last_harvest_utc": "2026-12-22T09:26:10.129138+00:00"
+  "total_harvests": 41,
+  "last_harvest_utc": "2026-12-23T09:00:30.460194+00:00"
 }
