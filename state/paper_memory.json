@@ -197,17 +197,16 @@
     "2612.39766v1",
     "2612.39763v1",
     "2612.39760v1",
-    "2612.39751v1"
+    "2612.39751v1",
+    "2612.41450v1",
+    "2612.41447v1",
+    "2612.41443v1",
+    "2612.41457v1",
+    "2612.41449v1",
+    "2612.41448v1",
+    "2612.41446v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-24T12:54:08.129742+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 77.0,
-      "summary": "* **Breakthrough Signal:** Vision-language-action models utilize chain-of-thought reasoning to guide execution, but face severe computational barriers in dynamic deployment (*2611.31240v1*).\n* **Repro"
-    },
     {
       "timestamp_utc": "2026-11-25T11:38:42.586655+00:00",
       "topic": "agentic ai tool use",
@@ -439,8 +438,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As Principal Investigator for SynthScholar, I identify the following research imperatives in agentic tool use:\n\n*   **Breakthrough Signal:** Lyu et al. (2612.39769v1) demonstrate that agentic cognitio"
+    },
+    {
+      "timestamp_utc": "2026-12-25T09:24:19.648601+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 89.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following priority research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *RSIBench* (2612.41450v1) introduces a recursive frame"
     }
   ],
-  "total_harvests": 42,
-  "last_harvest_utc": "2026-12-24T09:12:43.342192+00:00"
+  "total_harvests": 43,
+  "last_harvest_utc": "2026-12-25T09:24:19.648601+00:00"
 }
