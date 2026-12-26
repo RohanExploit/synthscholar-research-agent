@@ -208,14 +208,6 @@
   ],
   "harvest_history": [
     {
-      "timestamp_utc": "2026-11-25T11:38:42.586655+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 65.0,
-      "summary": "As SynthScholar PI, I present the following research directive for agentic tool use, synthesizing current repository capabilities with preprint insights:\n\n*   **Breakthrough Signal:** Recent advanceme"
-    },
-    {
       "timestamp_utc": "2026-11-26T11:27:47.629626+00:00",
       "topic": "agentic ai tool use",
       "papers_processed": 7,
@@ -446,8 +438,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 89.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following priority research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *RSIBench* (2612.41450v1) introduces a recursive frame"
+    },
+    {
+      "timestamp_utc": "2026-12-26T08:57:50.554324+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 75.0,
+      "summary": "**Research Opportunity Brief: Recursive Agentic Tool Orchestration**\n\n*   **Breakthrough Signal:** *RSIBench* (2612.41450v1) demonstrates that agents can autonomously refine their own tool-use harness"
     }
   ],
-  "total_harvests": 43,
-  "last_harvest_utc": "2026-12-25T09:24:19.648601+00:00"
+  "total_harvests": 44,
+  "last_harvest_utc": "2026-12-26T08:57:50.554324+00:00"
 }
