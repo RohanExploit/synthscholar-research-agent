@@ -208,14 +208,6 @@
   ],
   "harvest_history": [
     {
-      "timestamp_utc": "2026-11-27T11:17:20.596258+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "As SynthScholar PI, I present the following research synthesis regarding agentic tool use:\n\n*   **Breakthrough Signal:** *DexLink* (2611.34936v1) demonstrates that chaining hand-object poses offers a "
-    },
-    {
       "timestamp_utc": "2026-11-28T10:46:29.571473+00:00",
       "topic": "agentic ai tool use",
       "papers_processed": 7,
@@ -446,8 +438,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 75.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *RSIBench* (2612.41450v1) suggests agents can recursively optim"
+    },
+    {
+      "timestamp_utc": "2026-12-28T10:14:10.545778+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 75.0,
+      "summary": "As Principal Investigator, I present the following strategic briefing on agentic tool use:\n\n*   **Breakthrough Signal:** *RSIBench: Can AI Agents Improve Their Own Harnesses?* (2612.41450v1) identifie"
     }
   ],
-  "total_harvests": 45,
-  "last_harvest_utc": "2026-12-27T09:17:44.013178+00:00"
+  "total_harvests": 46,
+  "last_harvest_utc": "2026-12-28T10:14:10.545778+00:00"
 }
