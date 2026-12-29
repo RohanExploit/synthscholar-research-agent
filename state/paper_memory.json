@@ -204,17 +204,16 @@
     "2612.41457v1",
     "2612.41449v1",
     "2612.41448v1",
-    "2612.41446v1"
+    "2612.41446v1",
+    "2612.45392v1",
+    "2612.45391v1",
+    "2612.45377v1",
+    "2612.45394v1",
+    "2612.45386v1",
+    "2612.45382v1",
+    "2612.45381v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-28T10:46:29.571473+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "As Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** Recent integration of Vision-Language Models (VLMs) into point-correspondenc"
-    },
     {
       "timestamp_utc": "2026-11-29T10:52:57.421545+00:00",
       "topic": "agentic ai tool use",
@@ -446,8 +445,16 @@
       "new_papers": 0,
       "top_arbitrage_score": 75.0,
       "summary": "As Principal Investigator, I present the following strategic briefing on agentic tool use:\n\n*   **Breakthrough Signal:** *RSIBench: Can AI Agents Improve Their Own Harnesses?* (2612.41450v1) identifie"
+    },
+    {
+      "timestamp_utc": "2026-12-29T09:54:56.604030+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "**Research Opportunity Brief: Agentic Tool Orchestration**\n\n*   **Breakthrough Signal:** Emerging architectures like *Evo4D* and *Reelvolve* demonstrate that agentic tool use\u2014specifically integrating "
     }
   ],
-  "total_harvests": 46,
-  "last_harvest_utc": "2026-12-28T10:14:10.545778+00:00"
+  "total_harvests": 47,
+  "last_harvest_utc": "2026-12-29T09:54:56.604030+00:00"
 }
