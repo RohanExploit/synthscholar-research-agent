@@ -211,17 +211,16 @@
     "2612.45394v1",
     "2612.45386v1",
     "2612.45382v1",
-    "2612.45381v1"
+    "2612.45381v1",
+    "2612.47182v1",
+    "2612.47179v1",
+    "2612.47187v1",
+    "2612.47185v1",
+    "2612.47183v1",
+    "2612.47176v1",
+    "2612.47172v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-11-29T10:52:57.421545+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 0,
-      "top_arbitrage_score": 63.0,
-      "summary": "**Research Opportunity: Embodied Agentic Tool Use**\n\n*   **Breakthrough Signal:** Recent advancements in *Tracking Any Point with Agentic Visual Reasoning* (2611.34943v1) and *DexLink* (2611.34936v1) "
-    },
     {
       "timestamp_utc": "2026-11-30T12:08:43.764106+00:00",
       "topic": "agentic ai tool use",
@@ -453,8 +452,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "**Research Opportunity Brief: Agentic Tool Orchestration**\n\n*   **Breakthrough Signal:** Emerging architectures like *Evo4D* and *Reelvolve* demonstrate that agentic tool use\u2014specifically integrating "
+    },
+    {
+      "timestamp_utc": "2026-12-30T09:45:34.351709+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "**Research Opportunity: Agentic Tool Orchestration**\n\n*   **Breakthrough Signal:** Current agentic frameworks (e.g., `langgenius/dify`, `anthropics/claude-code`) demonstrate sophisticated tool-use cap"
     }
   ],
-  "total_harvests": 47,
-  "last_harvest_utc": "2026-12-29T09:54:56.604030+00:00"
+  "total_harvests": 48,
+  "last_harvest_utc": "2026-12-30T09:45:34.351709+00:00"
 }
