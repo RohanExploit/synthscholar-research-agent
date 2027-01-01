@@ -225,17 +225,16 @@
     "2612.49156v1",
     "2612.49155v1",
     "2612.49152v1",
-    "2612.49151v1"
+    "2612.49151v1",
+    "2612.51189v1",
+    "2612.51173v1",
+    "2612.51172v1",
+    "2612.51197v1",
+    "2612.51192v1",
+    "2612.51184v1",
+    "2612.51174v1"
   ],
   "harvest_history": [
-    {
-      "timestamp_utc": "2026-12-01T19:49:11.013600+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 89.0,
-      "summary": "As SynthScholar PI, I present the following research directive on agentic tool use:\n\n*   **Breakthrough Signal:** *EnvOpt* (2611.41901v1) demonstrates that recursive self-improvement (RSI) for tool-us"
-    },
     {
       "timestamp_utc": "2026-12-03T00:57:51.564094+00:00",
       "topic": "agentic ai tool use",
@@ -467,8 +466,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar PI, I present the following brief on agentic tool use:\n\n*   **Breakthrough Signal:** Integration of weight-space representations from *Weight-Space 3D Object Localization on Real-World"
+    },
+    {
+      "timestamp_utc": "2027-01-01T10:05:28.708488+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 7,
+      "top_arbitrage_score": 77.0,
+      "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic AI tool use:\n\n*   **Breakthrough Signal:** *Cross-solver multibody modelling and verification with lang"
     }
   ],
-  "total_harvests": 49,
-  "last_harvest_utc": "2026-12-31T09:46:46.370036+00:00"
+  "total_harvests": 50,
+  "last_harvest_utc": "2027-01-01T10:05:28.708488+00:00"
 }
