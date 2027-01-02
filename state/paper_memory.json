@@ -236,14 +236,6 @@
   ],
   "harvest_history": [
     {
-      "timestamp_utc": "2026-12-03T00:57:51.564094+00:00",
-      "topic": "agentic ai tool use",
-      "papers_processed": 7,
-      "new_papers": 7,
-      "top_arbitrage_score": 77.0,
-      "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic tool use:\n\n*   **Breakthrough Signal:** *SpatialPaw* (2612.02447v1) demonstrates that delegating comple"
-    },
-    {
       "timestamp_utc": "2026-12-04T03:30:35.901478+00:00",
       "topic": "agentic ai tool use",
       "papers_processed": 7,
@@ -474,8 +466,16 @@
       "new_papers": 7,
       "top_arbitrage_score": 77.0,
       "summary": "As SynthScholar Principal Investigator, I identify the following research trajectory for agentic AI tool use:\n\n*   **Breakthrough Signal:** *Cross-solver multibody modelling and verification with lang"
+    },
+    {
+      "timestamp_utc": "2027-01-02T09:30:29.073135+00:00",
+      "topic": "agentic ai tool use",
+      "papers_processed": 7,
+      "new_papers": 0,
+      "top_arbitrage_score": 63.0,
+      "summary": "As SynthScholar Principal Investigator, I present the following brief on agentic tool orchestration:\n\n*   **Breakthrough Signal:** *Cross-solver multibody modelling and verification with language-mode"
     }
   ],
-  "total_harvests": 50,
-  "last_harvest_utc": "2027-01-01T10:05:28.708488+00:00"
+  "total_harvests": 51,
+  "last_harvest_utc": "2027-01-02T09:30:29.073135+00:00"
 }
